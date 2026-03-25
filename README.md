@@ -2,7 +2,7 @@
 
 A full-stack stat tracking and analytics platform that enables users to log, manage, and analyze structured daily data across fully customizable categories — built for individuals who want deeper insights into their habits, performance, and trends.
 
-> **Live Demo:** [placeholder]
+> **Live Demo:** [Link not yet active]
 
 > **Recorded Demo:** ![Demo](demo/demo.gif) Coming Soon!
 
